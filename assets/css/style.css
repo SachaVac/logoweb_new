@@ -1,0 +1,117 @@
+/* RESET & GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+/* CONTAINER FOR TEXT PAGES */
+.page {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 18px 40px;
+    border-bottom: 1px solid #e4e4e4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo a {
+    text-decoration: none;
+    color: #000;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.navbar nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #000;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.navbar nav a:hover {
+    opacity: 0.6;
+}
+
+/* HERO */
+.hero {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+
+.hero img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-text {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    color: white;
+    font-size: 26px;
+    text-shadow: 0 0 8px rgba(0,0,0,0.5);
+}
+
+/* HEADINGS */
+.page h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.page h2 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* PARAGRAPHS */
+.page p {
+    margin-bottom: 20px;
+    font-size: 17px;
+    color: #333;
+}
+
+/* GALLERY */
+.gallery-grid {
+    columns: 3;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 60px;
+    padding: 20px 0;
+    text-align: center;
+    border-top: 1px solid #e4e4e4;
+    color: #888;
+    font-size: 14px;
+}
